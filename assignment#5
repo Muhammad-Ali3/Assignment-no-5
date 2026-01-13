@@ -1,0 +1,297 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "f5dd226e-1387-465a-822e-4432644b97f0",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "1\n",
+      "2\n",
+      "3\n",
+      "4\n",
+      "5\n",
+      "6\n",
+      "7\n",
+      "8\n",
+      "9\n",
+      "10\n"
+     ]
+    }
+   ],
+   "source": [
+    "for i in range(1, 11):\n",
+    "    print(i)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "229aed42-64c9-4c7c-a249-ffb0e6adb345",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "2\n",
+      "4\n",
+      "6\n",
+      "8\n",
+      "10\n",
+      "12\n",
+      "14\n",
+      "16\n",
+      "18\n",
+      "20\n"
+     ]
+    }
+   ],
+   "source": [
+    "i = 2\n",
+    "while i <= 20:\n",
+    "    print(i)\n",
+    "    i += 2\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "39c1a7c5-8a2a-4ff3-b360-a91aaff22ddc",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "5 x 1 = 5\n",
+      "5 x 2 = 10\n",
+      "5 x 3 = 15\n",
+      "5 x 4 = 20\n",
+      "5 x 5 = 25\n",
+      "5 x 6 = 30\n",
+      "5 x 7 = 35\n",
+      "5 x 8 = 40\n",
+      "5 x 9 = 45\n",
+      "5 x 10 = 50\n"
+     ]
+    }
+   ],
+   "source": [
+    "for i in range(1, 11):\n",
+    "    print(\"5 x\", i, \"=\", 5 * i)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "69a6b299-12bd-4382-bdf9-711e8a3ee784",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "First fruit: Apple\n",
+      "Last fruit: Grapes\n"
+     ]
+    }
+   ],
+   "source": [
+    "fruits = (\"Apple\", \"Banana\", \"Mango\", \"Orange\", \"Grapes\")\n",
+    "\n",
+    "print(\"First fruit:\", fruits[0])\n",
+    "print(\"Last fruit:\", fruits[-1])\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "0d14e243-674d-42fa-a08d-390d46a048e3",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "10\n",
+      "20\n",
+      "30\n",
+      "40\n",
+      "50\n"
+     ]
+    }
+   ],
+   "source": [
+    "t = (10, 20, 30, 40, 50)\n",
+    "\n",
+    "for item in t:\n",
+    "    print(item)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "d9d75a74-25c8-4e51-82c0-4113aa37b623",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello Python\n"
+     ]
+    }
+   ],
+   "source": [
+    "def greet():\n",
+    "    print(\"Hello Python\")\n",
+    "\n",
+    "greet()\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "5b589187-e268-4d29-abad-db9031c0a7a9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "2 x 1 = 2\n",
+      "2 x 2 = 4\n",
+      "2 x 3 = 6\n",
+      "2 x 4 = 8\n",
+      "2 x 5 = 10\n",
+      "2 x 6 = 12\n",
+      "2 x 7 = 14\n",
+      "2 x 8 = 16\n",
+      "2 x 9 = 18\n",
+      "2 x 10 = 20\n"
+     ]
+    }
+   ],
+   "source": [
+    "def table_of_2():\n",
+    "    for i in range(1, 11):\n",
+    "        print(\"2 x\", i, \"=\", 2 * i)\n",
+    "\n",
+    "table_of_2()\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "be4f3ebe-08c3-4cca-b68c-32bffa0949eb",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Odd\n"
+     ]
+    }
+   ],
+   "source": [
+    "def check_even_odd(num):\n",
+    "    if num % 2 == 0:\n",
+    "        print(\"Even\")\n",
+    "    else:\n",
+    "        print(\"Odd\")\n",
+    "\n",
+    "check_even_odd(7)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "dca9d0ac-9db5-4949-96a2-49193f911b72",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "4 x 1 = 4\n",
+      "4 x 2 = 8\n",
+      "4 x 3 = 12\n",
+      "4 x 4 = 16\n",
+      "4 x 5 = 20\n",
+      "4 x 6 = 24\n",
+      "4 x 7 = 28\n",
+      "4 x 8 = 32\n",
+      "4 x 9 = 36\n",
+      "4 x 10 = 40\n"
+     ]
+    }
+   ],
+   "source": [
+    "def print_table(num):\n",
+    "    for i in range(1, 11):\n",
+    "        print(num, \"x\", i, \"=\", num * i)\n",
+    "\n",
+    "print_table(4)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "74d68e4c-dfd9-4f14-87b1-96207589693e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Even\n"
+     ]
+    }
+   ],
+   "source": [
+    "def is_even(num):\n",
+    "    if num % 2 == 0:\n",
+    "        print(\"Even\")\n",
+    "    else:\n",
+    "        print(\"Odd\")\n",
+    "\n",
+    "is_even(10)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "cf5e96ec-a918-4622-be75-d32910969fe5",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
